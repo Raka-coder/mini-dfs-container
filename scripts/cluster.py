@@ -28,7 +28,7 @@ def run_podman(args: list[str], check: bool = True) -> subprocess.CompletedProce
     return subprocess.run(cmd, check=check, text=True, capture_output=True)
 
 
-def cmd_build(args: argparse.Namespace) -> int:
+def cmd_build(_args: argparse.Namespace) -> int:
     logger.info("BUILD_START image=localhost/dfsx:latest")
     # Tar source to pipe into podman build in WSL
     import io
@@ -242,7 +242,7 @@ def cmd_down(args: argparse.Namespace) -> int:
     return 0
 
 
-def cmd_ps(args: argparse.Namespace) -> int:
+def cmd_ps(_args: argparse.Namespace) -> int:
     res = run_podman(["ps", "--filter", "name=dfs-"])
     sys.stdout.write(res.stdout)
     return res.returncode

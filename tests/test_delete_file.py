@@ -37,7 +37,7 @@ def test_delete_file_frees_chunks_on_data_nodes(monkeypatch) -> None:
         def __init__(self, address: str) -> None:
             self.address = address
 
-        def DeleteChunk(self, request, timeout=None):
+        def DeleteChunk(self, request, timeout=None):  # noqa: ARG002
             deleted.append((self.address, request.chunk_id))
             return dfs_pb2.DeleteChunkResponse(ok=True)
 
@@ -53,6 +53,6 @@ def test_delete_file_frees_chunks_on_data_nodes(monkeypatch) -> None:
         ("dn-1:50052", "c2"),
         ("dn-2:50052", "c1"),
     ]
-    assert state.files == {}
-    assert state.chunks == {}
+    assert not state.files
+    assert not state.chunks
     assert state.node_chunks["dn-1"] == set()

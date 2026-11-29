@@ -11,7 +11,7 @@ def test_chunk_bounds_50mb_file_produces_seven_chunks() -> None:
 
 
 def test_chunk_bounds_empty_file_has_no_chunks() -> None:
-    assert chunk_bounds(0, 8 * (1 << 20)) == []
+    assert not chunk_bounds(0, 8 * (1 << 20))
 
 
 def test_chunk_bounds_small_file_is_single_chunk() -> None:

@@ -5,8 +5,6 @@ import queue
 import threading
 import time
 
-import grpc
-
 from common.config import config
 from common.grpc_util import get_channel
 from master.placement import pick_targets

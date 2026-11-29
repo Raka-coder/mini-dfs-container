@@ -1,0 +1,43 @@
+[MASTER]
+# Generated protobuf stubs are not understood by pylint; treat their members as valid.
+generated-members=dfs_pb2.*,proto.dfs_pb2.*,dfs_pb2_grpc.*,proto.dfs_pb2_grpc.*,grpc.RpcError.code,os.pwrite,os.pread
+
+[MESSAGES CONTROL]
+disable=
+    missing-docstring,
+    missing-module-docstring,
+    missing-class-docstring,
+    missing-function-docstring,
+    invalid-name,
+    too-few-public-methods,
+    too-many-arguments,
+    too-many-locals,
+    too-many-branches,
+    too-many-statements,
+    too-many-instance-attributes,
+    too-many-positional-arguments,
+    broad-exception-caught,
+    logging-fstring-interpolation,
+    logging-not-lazy,
+    inconsistent-return-statements,
+    no-else-return,
+    consider-using-with,
+    duplicate-code,
+    cell-var-from-loop,
+    unused-argument,
+    protected-access,
+    subprocess-run-check,
+    unnecessary-else-after-return,
+    redefined-outer-name,
+
+[FORMAT]
+max-line-length=100
+
+[DESIGN]
+max-args=10
+max-locals=25
+max-branches=15
+max-statements=60
+
+[SIMILARITIES]
+min-similarity-lines=10

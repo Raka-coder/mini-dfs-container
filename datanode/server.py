@@ -7,7 +7,7 @@ from pathlib import Path
 import shutil
 import signal
 import sys
-from typing import Iterator
+from typing import Any, Iterator
 
 import grpc
 from prometheus_client import Counter, Gauge, start_http_server
@@ -87,6 +87,7 @@ class DataNodeServiceImpl(dfs_pb2_grpc.DataNodeServiceServicer):
         hasher = hashlib.sha256()
         bytes_written = 0
         tmp_path: Path | None = None
+        f = None
 
         try:
             for frame in request_iterator:

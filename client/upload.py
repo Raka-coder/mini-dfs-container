@@ -80,7 +80,7 @@ class Uploader:
 
                 try:
                     resp = with_retry(
-                        lambda t=t: dfs_pb2_grpc.DataNodeServiceStub(
+                        lambda t=t, gen=gen: dfs_pb2_grpc.DataNodeServiceStub(
                             get_channel(t.address)
                         ).StoreChunk(gen(), timeout=60.0)
                     )

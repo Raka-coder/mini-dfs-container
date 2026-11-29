@@ -39,6 +39,6 @@ def test_reallocate_uses_alive_holder_as_source() -> None:
     mgr.scan()
 
     assert mgr.get_queue_depth() == 1
-    _task_id, _cid, source_id, target_id, _checksum = mgr._queue.get_nowait()
+    _task_id, _cid, source_id, target_id, _checksum = mgr._queue.get_nowait()  # pylint: disable=protected-access
     assert source_id == "dn-1"
     assert target_id not in {"dn-1", "dn-2"}

@@ -33,7 +33,7 @@ SUMMARY_CSV = RESULTS_DIR / "fault_summary.csv"
 
 def podman(*args: str) -> subprocess.CompletedProcess:
     cmd = ["podman", *args]
-    return subprocess.run(cmd, text=True, capture_output=True)
+    return subprocess.run(cmd, text=True, capture_output=True, check=False)
 
 
 def container_name(node_id: str) -> str:
@@ -53,7 +53,7 @@ def start_node(node_id: str) -> None:
 
 def cli(*args: str) -> subprocess.CompletedProcess:
     cmd = ["podman", "exec", CLIENT_CONTAINER, "python", "-m", "client.cli", *args]
-    return subprocess.run(cmd, text=True, capture_output=True)
+    return subprocess.run(cmd, text=True, capture_output=True, check=False)
 
 
 def wait_for_master_down(node_id: str, timeout: float = 40.0) -> bool:
