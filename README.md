@@ -530,7 +530,7 @@ Grafik dihasilkan di `results/plots/`:
 6. `scalability_nodes.png` (Skalabilitas node 2 s/d 16)
 7. `recovery_timeline.png` (Waktu deteksi failure & durasi re-replikasi)
 
-Hasil raw: `results/bench_runs.csv` (24 baris real). Ringkasan: `results/SUMMARY.md`.
+Hasil raw: `results/bench_runs.csv` (24 baris real). Ringkasan: lihat `results/bench_runs.csv` dan `results/latency_run1.json`.
 
 ---
 
@@ -647,7 +647,7 @@ Referensi hasil eksperimen:
 | `results/bench_runs.csv` | Raw measurement benchmark (24 baris real, 0 PENDING_RUN) |
 | `results/latency_run1.json` | Latency per operasi (avg, p50, p95, p99) untuk 100 berkas |
 | `results/fault_summary.csv` | Hasil fault tolerance F1–F6 (6/6 PASS) |
-| `results/SUMMARY.md` | Ringkasan throughput, latency, speedup, efficiency |
+| `results/latency_run1.json` | Latency per operasi (avg, p50, p95, p99) untuk 100 berkas |
 | `results/plots/` | 7 grafik PNG (>10 KB, data-driven) |
 | `docs/evidence/` | Output verifikasi fase (phase1–5.md, smoke.md) |
 | `docs/LAPORAN_DFSX.md` | Artikel ilmiah (IEEE, 8 bab) dengan gambar & tabel |
