@@ -19,6 +19,7 @@ podman stop dfs-grafana dfs-prometheus dfs-client dfs-dn1 dfs-dn2 dfs-dn3 dfs-ma
 ## 2. Start (saat demo mulai, ~20 detik)
 
 ```powershell
+podman machine start
 podman start dfs-master dfs-dn1 dfs-dn2 dfs-dn3 dfs-client dfs-prometheus dfs-grafana
 Start-Sleep -Seconds 20
 ```
